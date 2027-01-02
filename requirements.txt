@@ -1,0 +1,27 @@
+
+# Deep Learning Framework
+torch>=2.2,<3.0
+
+# Data Processing
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+
+# Machine Learning
+scikit-learn>=1.3
+imbalanced-learn>=0.11
+
+# Visualization
+matplotlib>=3.7
+seaborn>=0.12
+
+# Model Explainability
+shap>=0.44
+
+# Graph Processing
+networkx>=3.0
+
+# Utilities
+tqdm>=4.65
+PyYAML>=6.0
+joblib>=1.3
